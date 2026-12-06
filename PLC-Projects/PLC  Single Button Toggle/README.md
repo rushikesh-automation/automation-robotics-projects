@@ -25,8 +25,8 @@ Normally, toggling a single output with one push button requires a counter or ri
 - **Controller:** MicroLogix 1100 Series B (`Bul.1763`)
 
 ## Repository Files
-- `PLC_SINGLE_BUTTON_TOGGLE.RSS` - RSLogix project file
-- `single_button_toggle_ladder.pdf` - Printed PDF of the ladder diagram
+- `plc_single_button_toggle.RSS` - RSLogix project file
+- `plc_single_button_toggle.pdf` - Printed PDF of the ladder diagram
 
 ---
 **Rushikesh Pawar** | B.Tech Automation & Robotics Engineering
