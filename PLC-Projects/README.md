@@ -9,13 +9,12 @@ This repository documents my engineering work, learning, and hands-on exploratio
 
 ## PLC Projects
 
-Projects involving PLC programming, ladder logic, and industrial control.
+Hands-on PLC ladder logic, analog scaling, sequential control, and VFD integration projects built on Allen-Bradley MicroLogix 1100 (`RSLogix Micro Starter Lite`):
 
-- **Water Tank Filling Automation** — Automated water level control.
-- **Traffic Light Control** — Traffic signal sequence using PLC logic.
-- **Chemical Mixing System** — Automated mixing sequence.
-- **Motor Control** — PLC-based motor control applications.
-
+- **[PLC-VFD Analog Speed Reference Control](./PLC-VFD%20Analog%20Speed%20Reference%20Control)** — MicroLogix 1100 interfaced with a Danfoss VLT Micro Drive FC 51 (`0–10 V` speed reference, direction interlocking, and hardware demo video).
+- **[PLC Elevator Control System](./PLC%20Elevator%20Control%20System)** — 3-floor (G+2) elevator sequence with call latching, limit switch position control, directional interlocking, and a 20-second door timer.
+- **[PLC Temperature Control](./PLC%20Temperature%20Control)** — Analog input scaling (`SCP`, `0–100°C`) with `LES`/`GRT` comparators and interlocked Heater/Cooler relay outputs.
+- **[PLC Single Button Toggle](./PLC%20Single%20Button%20Toggle)** — Single momentary push-button flip-flop toggle logic using internal memory bits (`B3`) and scan-cycle interlocking.
 ---
 
 ## Industrial Automation
